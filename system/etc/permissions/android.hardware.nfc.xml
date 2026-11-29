@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- WearAlipay NFC Reader Feature Declaration -->
+<permissions>
+    <feature name="android.hardware.nfc" />
+    <feature name="android.hardware.nfc.any" />
+    <feature name="android.hardware.nfc.hce" />
+    <feature name="android.hardware.nfc.hcef" />
+</permissions>

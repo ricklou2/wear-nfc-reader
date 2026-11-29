@@ -1,0 +1,6 @@
+id=wear_nfc_reader_all
+name=WearOS NFC Reader Enabler (All Configs)
+version=v1.9
+versionCode=109
+author=custom
+description=最终精简版：仅两处改动——7 个芯片配置 UID=4B9F2D3E；nci.conf 读卡轮询 POLLING_TECH_MASK=0x01（仅 Type A）。其余全部保持出厂。
