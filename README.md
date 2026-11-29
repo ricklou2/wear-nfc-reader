@@ -10,7 +10,7 @@ A Magisk module that puts the NFC controller of a Wear OS device into tag-reader
 
 ### The two changes
 
-1. **Core configuration (`NXP_CORE_CONF`) in all seven chip config files.** The parameter with ID `0x33` (4 bytes) is set to `4B 9F 2D 3E`.
+1. **Core configuration (`NXP_CORE_CONF`) in all seven chip config files.** The parameter with ID `0x33` (4 bytes) is set to `4B 9F 2D 3E`. To emulate a different UID, simply replace these eight hexadecimal digits with the target value.
 2. **Polling mask in `libnfc-nci.conf`.** `POLLING_TECH_MASK=0x01`, so the controller polls NFC Technology A only.
 
 The permission files support the same goal:
@@ -42,7 +42,7 @@ Licensed under the MIT License — see [LICENSE](LICENSE). Terms: [DISCLAIMER.md
 
 ### 两处改动
 
-1. **全部七个芯片配置文件中的核心配置（`NXP_CORE_CONF`）。** ID 为 `0x33` 的参数（4 字节）被设为 `4B 9F 2D 3E`。
+1. **全部七个芯片配置文件中的核心配置（`NXP_CORE_CONF`）。** ID 为 `0x33` 的参数（4 字节）被设为 `4B 9F 2D 3E`。如需模拟其他 UID，替换这组 8 位十六进制数字即可。
 2. **`libnfc-nci.conf` 的轮询掩码。** `POLLING_TECH_MASK=0x01`，控制器仅轮询 NFC Type A 技术。
 
 权限文件配合实现同一目标：
@@ -74,7 +74,7 @@ Licensed under the MIT License — see [LICENSE](LICENSE). Terms: [DISCLAIMER.md
 
 ### 兩處變更
 
-1. **全部七個晶片設定檔中的核心設定（`NXP_CORE_CONF`）。** ID 為 `0x33` 的參數（4 位元組）被設為 `4B 9F 2D 3E`。
+1. **全部七個晶片設定檔中的核心設定（`NXP_CORE_CONF`）。** ID 為 `0x33` 的參數（4 位元組）被設為 `4B 9F 2D 3E`。如需模擬其他 UID，替換這組 8 位十六進位數字即可。
 2. **`libnfc-nci.conf` 的輪詢遮罩。** `POLLING_TECH_MASK=0x01`，控制器僅輪詢 NFC Type A 技術。
 
 權限檔案配合實現同一目標：
